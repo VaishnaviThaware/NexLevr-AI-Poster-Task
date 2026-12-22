@@ -29,9 +29,6 @@ Digital Marketing, Design and more, with a certificate on completion.
 - How layout, colour and text hierarchy affect a poster
 - How to turn a campaign idea into a visual
 
-## Files
-- Learn__Create__Build_Your_Future.png : the final poster
-
 ## Note
 This poster was created for learning and internship purposes. Brand names
 and logos belong to their respective owners.
