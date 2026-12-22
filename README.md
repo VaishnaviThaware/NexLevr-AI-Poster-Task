@@ -3,7 +3,7 @@
 A promotional poster for @NEXLEVR AI Studio's learning tracks, created as part
 of my internship task using AI tools.
 
-![Poster](Learn__Create__Build_Your_Future.png)
+![Poster](Learn, Create, Build Your Future.png)
 
 ## About the task
 Design a poster that promotes free, self-paced learning tracks in AI,
